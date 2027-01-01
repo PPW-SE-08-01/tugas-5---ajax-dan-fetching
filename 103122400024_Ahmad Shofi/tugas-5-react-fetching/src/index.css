@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f4f2ed;
+  --surface: #fbfaf7;
+  --ink: #18181b;
+  --muted: #57534e;
+  --line: #d6d3cd;
+  --accent: #1d4ed8;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  th,
+  td {
+    text-align: left;
+  }
+}
